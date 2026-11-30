@@ -7,6 +7,7 @@
 - Official website: https://pocket-editions-party-preview.cocobravebird.chatgpt.site/receipt-api
 - Logo: https://pocket-editions-party-preview.cocobravebird.chatgpt.site/receipt-check.png
 - Documentation: https://pocket-editions-party-preview.cocobravebird.chatgpt.site/openapi.json
+- Public support: https://payhip.com/PocketEditions/contact
 
 The API verifies the finalized net native USDC change for one public Base transaction and receiving address. It reports credits, debits, and their net amount, and can compare that amount exactly to a supplied expectation.
 
