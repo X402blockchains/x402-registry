@@ -1,0 +1,14 @@
+# SafeToCall
+- Type: API (seller; not a facilitator), plus a free remote MCP server and an A2A 1.0 endpoint for the same check
+- Description: Read-only check of one EVM contract before an agent sends a transaction to it: recent proxy upgrade, queued timelock change and when it can execute, and who can change the contract. Verdict no_flags_found / caution / stop, with not_checked[] listing what was not checked. Not an audit.
+- Website (HTTPS): https://safetocall.xyz
+- Logo (HTTPS): https://safetocall.xyz/logo.png
+- Documentation: https://safetocall.xyz/docs , https://safetocall.xyz/openapi.json , https://safetocall.xyz/llms.txt
+- Public repository: https://github.com/AvrahamAdvisory/safetocall-mcp
+- Networks and chain identifiers: payments on Base (eip155:8453); contracts checked on Ethereum (1), Base (8453), Arbitrum (42161), Optimism (10), Polygon (137), BSC (56)
+- Asset: USDC on Base (0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913)
+- Paid resource URLs and HTTP methods: GET https://safetocall.xyz/v1/contract/{chain_id}/{address} (x402 v2; an unpaid call returns HTTP 402 with a PAYMENT-REQUIRED header). Price per call: $0.02 when the answer is cached, $0.05 for a fresh check; the 402 states the exact amount.
+- Payment details: payTo 0x00c8dB9fa4CD4775CfB7B8A0EEec28e9e714574d (Base, eip155:8453, USDC). Successful payment link: Not provided.
+- Free routes: remote MCP https://safetocall.xyz/mcp (streamable HTTP, no key, rate-limited); A2A 1.0 https://safetocall.xyz/a2a/v1 (card https://safetocall.xyz/.well-known/agent-card.json)
+- Support channel: hello@safetocall.xyz , https://github.com/AvrahamAdvisory/safetocall-mcp/issues
+- Public link showing representation: https://github.com/AvrahamAdvisory/safetocall-mcp (same GitHub account as this PR)
