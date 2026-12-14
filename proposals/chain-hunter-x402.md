@@ -2,10 +2,11 @@
 
 ## Basic details
 - Project name: x402-audit-api (this application was originally filed as "chain-hunter-x402"; the retired development host has been replaced by the production host below)
+- Consolidation, not a duplicate: this proposal consolidates and updates the existing x402-audit-api record already approved and merged in X402blockchains/awesome-x402#53 (entry "x402-audit-api", merged 13 December 2026) into the canonical registry. It is the same single project operated by IVANLI2412, so no second resource entry is claimed and no duplicate website entry is created; awesome-x402#19 is reconciled with #53 and this registry proposal instead of adding another listing.
 - What does it do? (2–3 sentences): Deterministic static security audits for AI agents, paid per call with USDC on Base through HTTP 402. Ten routes cover JSON/ABI/repository quick audits, market pulse, EVM address risk, Solana SPL token audit, deep security scan, full repository audit, protocol due diligence, a prepaid audit bundle, pre-launch certification and an enterprise audit suite. All ten routes settle in USDC on Base mainnet via the x402 v2 exact scheme; the same ten tools are also published over MCP.
 - Type: paid API; not a facilitator.
 - Official website: https://x402-audit-api.mud-decimal-451.workers.dev/
-- Logo URL: https://cdn.simpleicons.org/solidity/000000 (alternate: https://cdn.simpleicons.org/github/181717) — both verified HTTP 200 on 14 December 2026. The service itself does not serve an image file, so no first-party logo route is claimed.
+- Logo URL: https://raw.githubusercontent.com/IVANLI2412/x402-registry/chain-hunter-proposal/logos/x402-audit-api.svg — the first-party x402-audit-api project logo (dark shield with teal/blue check and "x402 AUDIT API" wordmark), i.e. the same project logo SVG supplied publicly and approved in X402blockchains/awesome-x402#53, committed with this proposal at `logos/x402-audit-api.svg` (canonical in-repo path once merged). Verified HTTP 200 with `Content-Type: image/svg+xml` on 15 December 2026. The third-party Solidity/GitHub technology icons previously used from a public icon CDN are no longer used, because they are generic technology icons rather than this project's brand. The production host still serves no image route: `/logo.svg` returns the plain-text landing page with `Content-Type: text/plain`, so no host logo URL is claimed.
 - Documentation or getting-started link: https://x402-audit-api.mud-decimal-451.workers.dev/skill.md (agent quickstart, pricing and payment flow), https://x402-audit-api.mud-decimal-451.workers.dev/.well-known/x402.json (machine-readable manifest), https://x402-audit-api.mud-decimal-451.workers.dev/llms.txt (agent index) — all HTTP 200
 - Public support channel: https://github.com/IVANLI2412/x402-audit-api/issues (HTTP 200)
 - Official X (Twitter) account: none — no official account exists
@@ -52,7 +53,7 @@ All ten routes advertise the same network, asset and recipient; only the amount 
 
 ## Buyer guide
 - Exact x402 v2 flow (402 challenge → payment in USDC on Base → retry with the `X-Payment` header → paid result), plus referral terms and security notes: https://x402-audit-api.mud-decimal-451.workers.dev/skill.md, sections "x402 flow" and "Security notes". The same flow is described for MCP clients in https://github.com/IVANLI2412/x402-audit-api#how-it-works
-- Availability: the production host is a permanent public deployment, not a temporary development URL. Every link above returned HTTP 200 (or HTTP 402 for the paid routes) when checked on 14 December 2026.
+- Availability: the production host is a permanent public deployment, not a temporary development URL. Every host link above returned HTTP 200 (or HTTP 402 for the paid routes) when checked on 14 December 2026, and the first-party logo asset URL was verified HTTP 200 on 15 December 2026.
 
 ## Ownership reference
 - Repository: https://github.com/IVANLI2412/x402-audit-api (owner IVANLI2412, HTTP 200)
@@ -61,6 +62,6 @@ All ten routes advertise the same network, asset and recipient; only the amount 
 - SHA of latest commit: 59f1f27 (https://github.com/IVANLI2412/x402-audit-api/commit/59f1f272605c831e74e365abfa4ec701b12ab07b)
 
 ## Status
-- Status: production host, documentation and logo checked over HTTP on 14 December 2026; payment evidence unchanged from the record already on file. This is a reviewed proposal, not a deployment or facilitator approval.
+- Status: production host and documentation checked over HTTP on 14 December 2026; generic third-party icons replaced with the project's own first-party logo (`logos/x402-audit-api.svg`, HTTP 200) on 15 December 2026. This proposal consolidates and updates the already-approved X402blockchains/awesome-x402#53 record in the canonical registry; it is not a second listing. Payment evidence unchanged from the record already on file. This is a reviewed proposal, not a deployment or facilitator approval.
 - Application: (this PR)
-- Review date: 14 December 2026 (America/Santiago)
+- Review date: 15 December 2026 (America/Santiago)
