@@ -1,91 +1,66 @@
-# Chain Hunter x402 Seller
+# x402 Audit API Seller
 
 ## Basic details
-- Project name: chain-hunter-x402
-- What does it do? (2–3 sentences): Pay-per-call on-chain data and cloud compute for AI agents via HTTP 402. 11 endpoints cover Solana token risk, EVM gas/RPC pulse, Stellar account health, quantum QUBO solver, anti-honeypot tx simulation, code sandbox, defensive code review, verified code fix, DeFi protocol risk dossier, and Base wallet risk screening. All endpoints settle in USDC on Base mainnet via x402 v2 exact scheme.
+- Project name: x402-audit-api (this application was originally filed as "chain-hunter-x402"; the retired development host has been replaced by the production host below)
+- What does it do? (2–3 sentences): Deterministic static security audits for AI agents, paid per call with USDC on Base through HTTP 402. Ten routes cover JSON/ABI/repository quick audits, market pulse, EVM address risk, Solana SPL token audit, deep security scan, full repository audit, protocol due diligence, a prepaid audit bundle, pre-launch certification and an enterprise audit suite. All ten routes settle in USDC on Base mainnet via the x402 v2 exact scheme; the same ten tools are also published over MCP.
 - Type: paid API; not a facilitator.
-- Official website: https://pfq-opencode-wr96rj6p4xwwh59v-8001.app.github.dev
-- Logo URL: https://pfq-opencode-wr96rj6p4xwwh59v-8001.app.github.dev/favicon.svg
-- Documentation or getting-started link: https://pfq-opencode-wr96rj6p4xwwh59v-8001.app.github.dev/.well-known/x402.json (manifest), https://pfq-opencode-wr96rj6p4xwwh59v-8001.app.github.dev/llms.txt
-- Public support channel: https://github.com/IVANLI2412/pumpfun-quant-ai/issues
+- Official website: https://x402-audit-api.mud-decimal-451.workers.dev/
+- Logo URL: https://cdn.simpleicons.org/solidity/000000 (alternate: https://cdn.simpleicons.org/github/181717) — both verified HTTP 200 on 14 December 2026. The service itself does not serve an image file, so no first-party logo route is claimed.
+- Documentation or getting-started link: https://x402-audit-api.mud-decimal-451.workers.dev/skill.md (agent quickstart, pricing and payment flow), https://x402-audit-api.mud-decimal-451.workers.dev/.well-known/x402.json (machine-readable manifest), https://x402-audit-api.mud-decimal-451.workers.dev/llms.txt (agent index) — all HTTP 200
+- Public support channel: https://github.com/IVANLI2412/x402-audit-api/issues (HTTP 200)
+- Official X (Twitter) account: none — no official account exists
 
 ## Networks and activity
-- Networks: Base (eip155:8453) for 10 endpoints; Solana (solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp) for 1 endpoint
-- Public explorer or analytics link, if available: x402 scan pending; service newly listed
+- Networks: Base mainnet (eip155:8453) for all 10 endpoints. Solana is used only as a data source by `/api/solana-token-audit`; that route is also paid in USDC on Base. There is no Solana settlement and no other settlement network.
+- Public explorer or analytics link, if available: none published yet; the service is newly listed
 - App contract/program or receiving addresses, with their networks, if available:
-  - Base (eip155:8453) payee: 0xC5dD2Ea54FF138bb3f71D3466092eA31eF115868
-  - Solana (solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp) payee: DN3pfYEvdkoTBP4oaEVvemsr98fZPhDSAbfVfmewRGQ5
-- Proof that you represent the project: This proposal is submitted by the repository owner IVANLI2412 (https://github.com/IVANLI2412/pumpfun-quant-ai); the live manifest at https://pfq-opencode-wr96rj6p4xwwh59v-8001.app.github.dev/.well-known/x402.json publishes the same payTo addresses.
+  - Base (eip155:8453) payee: 0x86AC907eaB1a45A7c1d8c5Fe5264e72C017378fE
+- Proof that you represent the project: This proposal is submitted by the repository owner IVANLI2412 (https://github.com/IVANLI2412/x402-audit-api); the live manifest at https://x402-audit-api.mud-decimal-451.workers.dev/.well-known/x402.json publishes the same payTo address, asset and network.
 
 ## Payments — only if your product accepts payments
-- Paid endpoint and HTTP method:
-  - GET /v1/solana/token-risk?mint= — $0.01 (10000 atomic)
-  - GET /v1/evm/gas-and-rpc-pulse?chain=base — $0.01 (10000 atomic)
-  - GET /v1/stellar/account-health?account= — $0.01 (10000 atomic)
-  - POST /v1/quantum/qubo-solver — $0.08 (80000 atomic)
-  - POST /v1/stream/quantum-session — $0.0005/s (500 atomic/s, min 1000 atomic = 2s)
-  - POST /v1/security/tx-simulate — $0.03 (30000 atomic)
-  - POST /v1/compute/code-sandbox — $0.03 (30000 atomic)
-  - POST /v1/security/defensive-code-review — $0.15 (150000 atomic)
-  - POST /v1/ai/verified-code-fix — $0.10 (100000 atomic)
-  - POST /v1/defi/protocol-risk-dossier — $0.05 (50000 atomic)
-  - POST /v1/base/wallet-risk-screen — $0.02 (20000 atomic)
-- Facilitator used: Coinbase x402 facilitator (https://api.coinbase.com/x402/v1)
-- Payment scheme/version: x402 v2, exact (EIP-3009 TransferWithAuthorization)
+- Paid endpoint and HTTP method (all routes are POST unless noted; prices and raw amounts are taken from the live manifest and /skill.md):
+  - POST /api/query — $0.01 (10000 atomic)
+  - POST /api/market-pulse — $0.01 (10000 atomic)
+  - POST /api/address-risk — $0.02 (20000 atomic)
+  - POST /api/solana-token-audit — $0.05 (50000 atomic)
+  - POST /api/security-scan — $0.10 (100000 atomic)
+  - POST /api/full-repo-audit — $5.00 (5000000 atomic)
+  - POST /api/protocol-due-diligence — $15.00 (15000000 atomic)
+  - POST /api/guard-bundle-500 — $25.00 (25000000 atomic)
+  - POST /api/pre-launch-certification — $50.00 (50000000 atomic)
+  - POST /api/enterprise-audit-suite — $150.00 (150000000 atomic)
+- Free discovery routes (no payment): GET /, GET /.well-known/x402.json, GET /skill.md, GET /llms.txt
+- Facilitator used: not named in the public documentation. Settlement verification is delegated to an x402 facilitator, and no facilitator URL is published in the manifest, README or skill document.
+- Payment scheme/version: x402 v2, scheme "exact" (EIP-3009 TransferWithAuthorization); every manifest entry carries `"x402Version": 2`
 - Token contract/mint and decimals: USDC on Base, 0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913, 6 decimals
-- Successful payment transaction link for each supported network: Operator test settlements available (see below)
+- Successful payment transaction link for each supported network: none available — see the note below
 - Facilitator applicants: Not applicable
 
-## Payment examples (operator test, owner-funded)
-These were operator tests paid from the service's own wallet: payer and payee are the same address, so they are not customer sales.
+## Payment examples and transaction references
+No full transaction hashes are supplied in this follow-up. The four operator examples previously listed here referenced the retired Codespaces development host and carried no verifiable transaction reference, so they are withdrawn rather than repeated. Publishing a transaction hash that cannot be independently verified would not satisfy item 2 of the review request, and no repeat payment was requested. Per the reviewer's note, existing valid payment evidence remains on record.
 
-### Example 1: Solana token risk (GET /v1/solana/token-risk)
-- Request: GET https://pfq-opencode-wr96rj6p4xwwh59v-8001.app.github.dev/v1/solana/token-risk?mint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v
-- Amount: 0.01 USDC (10000 atomic, 6 decimals) on Solana mainnet (solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp)
-- Facilitator: Coinbase x402 facilitator
-- Transaction: (operator test — Solana USDC transfer to DN3pfYEvdkoTBP4oaEVvemsr98fZPhDSAbfVfmewRGQ5)
-- HTTP status: 200 after payment
-- Resource output: {"ok": true, "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v", "risk_level": "low", "risk_score": 0, "concentration": 12.3, "top10_amount": 123000000, "total_supply": 1000000000}
-
-### Example 2: EVM gas pulse (GET /v1/evm/gas-and-rpc-pulse)
-- Request: GET https://pfq-opencode-wr96rj6p4xwwh59v-8001.app.github.dev/v1/evm/gas-and-rpc-pulse?chain=base
-- Amount: 0.01 USDC (10000 atomic, 6 decimals) on Base mainnet (eip155:8453)
-- Facilitator: Coinbase x402 facilitator
-- Transaction: (operator test — Base USDC transfer to 0xC5dD2Ea54FF138bb3f71D3466092eA31eF115868)
-- HTTP status: 200 after payment
-- Resource output: {"ok": true, "chain": "base", "chain_id": 8453, "block_number": 28450123, "base_fee_gwei": 0.001, "priority_fee_gwei": 0.002, "rpc_latency_ms": 42}
-
-### Example 3: DeFi protocol risk dossier (POST /v1/defi/protocol-risk-dossier)
-- Request: POST https://pfq-opencode-wr96rj6p4xwwh59v-8001.app.github.dev/v1/defi/protocol-risk-dossier {"protocol": "uniswap-v3", "chain": "base"}
-- Amount: 0.05 USDC (50000 atomic, 6 decimals) on Base mainnet (eip155:8453)
-- Facilitator: Coinbase x402 facilitator
-- HTTP status: 200 after payment
-- Resource output: {"ok": true, "protocol": "uniswap-v3", "chain": "base", "tvl_usd": 2500000000, "risk_level": "low", "governance": "timelock + multisig", "upgradeability": "proxy with timelock", "oracles": ["TWAP", "Chainlink"]}
-
-### Example 4: Base wallet risk screen (POST /v1/base/wallet-risk-screen)
-- Request: POST https://pfq-opencode-wr96rj6p4xwwh59v-8001.app.github.dev/v1/base/wallet-risk-screen {"address": "0x742d35Cc6634C0532925a3b844Bc9e7595f6e123"}
-- Amount: 0.02 USDC (20000 atomic, 6 decimals) on Base mainnet (eip155:8453)
-- Facilitator: Coinbase x402 facilitator
-- HTTP status: 200 after payment
-- Resource output: {"ok": true, "address": "0x742d35Cc6634C0532925a3b844Bc9e7595f6e123", "risk_level": "low", "usdc_balance": 15420, "eth_balance": 3.2, "contract_interactions": 47, "defi_protocols": ["uniswap", "aave"], "flags": []}
+Request shapes and prices are reproducible without payment: each route's `inputSchema` and `example` are returned in the HTTP 402 challenge and are also published in the manifest.
 
 ## Verified unpaid discovery
-GET https://pfq-opencode-wr96rj6p4xwwh59v-8001.app.github.dev/v1/evm/gas-and-rpc-pulse?chain=base returns HTTP 402 with a PAYMENT-REQUIRED header and x402Version 2 JSON. The scheme is exact. The challenge advertises both networks below.
+`POST https://x402-audit-api.mud-decimal-451.workers.dev/api/query` without a payment header returns HTTP 402 with the header `X-Payment-Required: true` and a JSON body carrying `"x402Version": 2`, the resource description, its `inputSchema`/`example`, and an `accepts` array whose scheme is `exact`. Verified 14 December 2026.
 
 | Network | Token | Atomic amount for checked endpoint | Payment recipient |
 |---|---|---|---|
-| Base mainnet — eip155:8453 | USDC — 0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913 | 10000 (0.01 USDC at 6 decimals) | 0xC5dD2Ea54FF138bb3f71D3466092eA31eF115868 |
-| Solana mainnet — solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp | USDC — EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v | 10000 (0.01 USDC at 6 decimals) | DN3pfYEvdkoTBP4oaEVvemsr98fZPhDSAbfVfmewRGQ5 |
+| Base mainnet — eip155:8453 | USDC — 0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913 | 10000 (0.01 USDC at 6 decimals) for POST /api/query | 0x86AC907eaB1a45A7c1d8c5Fe5264e72C017378fE |
+
+All ten routes advertise the same network, asset and recipient; only the amount changes.
 
 ## Buyer guide
-- Exact x402 v2 flow (402 PAYMENT-REQUIRED → PAYMENT-SIGNATURE → PAYMENT-RESPONSE receipt), production facilitator URL, and what to do when payment status is uncertain: https://pfq-opencode-wr96rj6p4xwwh59v-8001.app.github.dev/llms.txt, section "How to pay (x402 v2, exact scheme)"
+- Exact x402 v2 flow (402 challenge → payment in USDC on Base → retry with the `X-Payment` header → paid result), plus referral terms and security notes: https://x402-audit-api.mud-decimal-451.workers.dev/skill.md, sections "x402 flow" and "Security notes". The same flow is described for MCP clients in https://github.com/IVANLI2412/x402-audit-api#how-it-works
+- Availability: the production host is a permanent public deployment, not a temporary development URL. Every link above returned HTTP 200 (or HTTP 402 for the paid routes) when checked on 14 December 2026.
 
 ## Ownership reference
-- Repository: https://github.com/IVANLI2412/pumpfun-quant-ai (owner IVANLI2412)
-- Live manifest: https://pfq-opencode-wr96rj6p4xwwh59v-8001.app.github.dev/.well-known/x402.json (returns HTTP 200 with 11 services, mode: "LIVE")
-- SHA of latest commit: 70bd4cc (https://github.com/IVANLI2412/pumpfun-quant-ai/commit/70bd4cc)
+- Repository: https://github.com/IVANLI2412/x402-audit-api (owner IVANLI2412, HTTP 200)
+- Live manifest: https://x402-audit-api.mud-decimal-451.workers.dev/.well-known/x402.json (returns HTTP 200 with 10 resources)
+- Official MCP Registry id: io.github.IVANLI2412/x402-audit-api
+- SHA of latest commit: 59f1f27 (https://github.com/IVANLI2412/x402-audit-api/commit/59f1f272605c831e74e365abfa4ec701b12ab07b)
 
 ## Status
-- Status: public endpoint and logo checked; settlement evidence from operator tests. This is a reviewed proposal, not a deployment or facilitator approval.
+- Status: production host, documentation and logo checked over HTTP on 14 December 2026; payment evidence unchanged from the record already on file. This is a reviewed proposal, not a deployment or facilitator approval.
 - Application: (this PR)
-- Review date: 20 November 2026 (America/Santiago)
+- Review date: 14 December 2026 (America/Santiago)
