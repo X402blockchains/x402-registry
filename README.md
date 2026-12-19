@@ -34,11 +34,13 @@ Using the website application too? Copy your pull-request link and paste it into
 
 An agent does not need to accept payments to apply. Write Not applicable in the payment section if it does not. Missing activity data is not zero usage: transaction and wallet figures appear only after a reliable feed is connected.
 
-## Payment facilitator applications
+## List your payment facilitator
 
-Include your public facilitator URL, supported/verify/settle URLs, supported networks and chain identifiers, x402 versions/schemes, token contracts/mints and decimals, and signer/relayer or router addresses. Separate these from merchant receiving wallets. Provide successful settlement explorer links for each network and a public ownership reference. Deployment blocks/slots and the first settlement date help us review historical coverage.
+**[Read the short facilitator requirements →](FACILITATOR-LISTING.md)** · **[Apply as a facilitator →](https://github.com/X402blockchains/x402-registry/issues/new?template=facilitator.yml)**
 
-You can also [open a facilitator question](https://github.com/X402blockchains/x402-registry/issues/new?template=facilitator.yml). For the website’s pull-request listing flow, add the proposal PR link to your application.
+Prepare your project links and ownership, supported payments, API/access instructions, public address roles, existing settlement examples for each requested mainnet, and integration/recovery documentation. The application has six required fields; an activity feed is optional for the later indexing step.
+
+Base, Solana, BNB Chain, Arc and other networks can be proposed. Keep supported mainnets separate from testnet or planned support. Official X account unavailable? State **None**. No payment or repository fork is needed to apply. Existing applications remain valid: update their original thread.
 
 ## Maintainer review queue
 
