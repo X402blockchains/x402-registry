@@ -1,75 +1,70 @@
 name: Apply as a facilitator
-description: List your x402 facilitator on X402blockchains (Base, Solana or BNB Chain)
+description: Submit an x402 facilitator to X402blockchains — six short required fields.
 title: "[Facilitator] "
 body:
   - type: markdown
     attributes:
-      value: "Public submissions only. Do not include keys, private contacts or signed authorizations. Listing review does not automatically enable indexing."
+      value: |
+        ## List your facilitator on X402blockchains
+        Read the [short requirements](https://github.com/X402blockchains/x402-registry/blob/main/FACILITATOR-LISTING.md), then complete the six fields below.
+        Already applied? Update your existing issue or PR. Applications are free. Never post credentials, private keys, customer data or signed authorizations.
   - type: input
     id: name
     attributes:
       label: Facilitator name
+      placeholder: Your facilitator's public name
     validations:
       required: true
   - type: textarea
     id: links
     attributes:
-      label: Website, logo and documentation
-      description: Provide public HTTPS URLs for all three.
+      label: Project, links and ownership
+      description: Add a short description, official HTTPS website, working logo, docs, public support, X account (or None), and a public ownership/affiliation reference.
     validations:
       required: true
   - type: textarea
     id: capabilities
     attributes:
-      label: Supported networks, versions and schemes
-      description: Include mainnet chain IDs, tokens and public supported/verify/settle endpoint URLs. Do not supply credentials.
+      label: Networks, assets and fees
+      description: List requested mainnets and chain identifiers, x402 versions/schemes, token contracts or mints, decimals and fees. Keep testnet/planned support separate.
+    validations:
+      required: true
+  - type: textarea
+    id: api
+    attributes:
+      label: API, access and integration
+      description: Give the exact supported/verify/settle URLs and methods. Link authentication/onboarding, integration and failed/pending settlement or lost-result recovery instructions. Private services should explain how review access is requested. Do not include credentials.
     validations:
       required: true
   - type: textarea
     id: addresses
     attributes:
-      label: Public signer, relayer and router addresses
-      description: Identify each address role and link its official publication.
+      label: Public addresses and history
+      description: Identify facilitator signers/relayers and any router/escrow, separate from merchant recipients. Link a public source for each role. Add first settlement date (UTC), deployment block/slot and address changes if known; explain unavailable or inapplicable items.
     validations:
       required: true
   - type: textarea
     id: evidence
     attributes:
-      label: Successful settlement evidence
-      description: Provide public transaction hashes with chain, token, amount and seller. Explain attribution and any limitations.
+      label: Successful settlement examples
+      description: Link existing successful settlement transactions for each requested mainnet. Identify chain, asset, amount, merchant recipient and facilitator attribution; label operator tests separately from external purchases. Do not make a new payment only for this application.
     validations:
       required: true
   - type: textarea
-    id: ownership
+    id: activity
     attributes:
-      label: Ownership evidence
-      description: Link a public domain or organization page confirming your association. Maintainers may request additional proof.
-    validations:
-      required: true
-  - type: textarea
-    id: history
-    attributes:
-      label: Historical indexing information
-      description: For each chain, give the first settlement date (UTC), deployment block or slot if known, token contract/mint and decimals. Explain signer rotations, routers and any public history endpoint. Separate mainnet from testnet.
-    validations:
-      required: true
-  - type: input
-    id: support
-    attributes:
-      label: Public support link
-      description: A public GitHub, Discord, Telegram or support page. Do not post private contact information.
-    validations:
-      required: true
+      label: Activity feed or export (optional)
+      description: For website transaction/volume updates, link a public read-only feed or verifiable export if available. State networks, tracked addresses, assets, UTC period, measurement and refresh rate; note batches and coverage gaps.
   - type: checkboxes
     id: checklist
     attributes:
-      label: Submission checklist
+      label: Before submitting
       options:
-        - label: I included an official working logo and public ownership evidence.
+        - label: I am authorized to submit these public project details and branding.
           required: true
-        - label: I separated facilitator signers from seller payment recipient addresses.
+        - label: I separated facilitator addresses from merchant recipients and labelled testnet, planned support and operator tests accurately.
           required: true
-        - label: I included successful settlement examples for every requested network.
+        - label: I included existing settlement evidence for the requested mainnets without exposing secrets or usable authorizations.
           required: true
-        - label: I understand this is a public application requiring review, not automatic listing or a security endorsement.
+        - label: I understand review, approval, website publication and activity indexing are separate steps; inclusion is not a security audit.
           required: true
