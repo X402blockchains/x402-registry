@@ -1,0 +1,18 @@
+# x402 Warehouse Marketplace
+- Type: Marketplace and API gateway (seller and listing platform for third-party API builders; not a facilitator)
+- Description: Open marketplace of pay-per-call x402 v2 APIs and MCP tools with a Trust Gate that checks an endpoint's live 402 quote before an agent pays. Its Managed Proxy gateway lets an API builder put an existing public HTTPS JSON API behind `https://x402warehouse.com/p/<slug>/*` and get paid per call on six chains without running a facilitator or writing payment verification code. Builders verify domain control first (https://x402warehouse.com/claim/), set route prices from $0.02 to $5.00, pay a platform fee of 10% capped at $0.10 per settled call, and are paid out weekly per (network, asset) once a balance reaches $10. Upstream errors are never charged. Remote MCP catalog: https://x402warehouse.com/mcp/catalog (Official MCP Registry: com.x402warehouse/catalog).
+- Website (HTTPS): https://x402warehouse.com/
+- Marketplace: https://x402warehouse.com/marketplace/
+- List Your API (Managed Proxy): https://x402warehouse.com/list/
+- Logo (HTTPS): https://x402warehouse.com/directory/img/providers/x402warehouse.com.png
+- Documentation: https://x402warehouse.com/developers/ , https://x402warehouse.com/developers/managed/ , https://x402warehouse.com/llms.txt , https://x402warehouse.com/api/managed/llms.txt
+- Networks and chain identifiers: Base (eip155:8453, USDC), Polygon (eip155:137, USDC), Arbitrum One (eip155:42161, USDC), Solana (solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp, USDC), Robinhood Chain (eip155:4663, USDG), Arc Mainnet (eip155:5042, USDC and EURC)
+- Paid resource URLs and HTTP methods: GET/POST https://x402warehouse.com/api/v2/route ($0.05), GET/POST https://x402warehouse.com/api/v2/priority-verify ($0.10), plus the catalog listed at https://x402warehouse.com/.well-known/x402 . An unpaid call returns HTTP 402 with a PAYMENT-REQUIRED header.
+- x402 version and payment scheme: x402 v2, exact
+- Token contracts / mint, decimals: USDC Base 0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913 ; USDC Polygon 0x3c499c542cEF5E3811e1192ce70d8cC03d5c3359 ; USDC Arbitrum 0xaf88d065e77c8cC2239327C5EDb3A432268e5831 ; USDC Solana EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v ; USDG Robinhood Chain 0x5fc5360D0400a0Fd4f2af552ADD042D716F1d168 ; USDC Arc 0x3600000000000000000000000000000000000000 ; EURC Arc 0xbEf5f6d51CB62b58e6A8f77868681825C6fe21c1 (all 6 decimals)
+- Seller payment recipient addresses (from the live 402 of /api/v2/route): EVM 0x890c6Ce32c638300DaEF35604B4e7Eba2e16A2De (Base, Polygon, Arbitrum); Solana 2NMvRcKWwjF1dZe7tR1JYCLYTJJSQ2Jy5KQmHG8fSpxc ; Robinhood Chain and Arc 0xa96e589b5db2b43d452bcd872e85b87ac342e14e
+- Facilitators used (we are not a facilitator): Coinbase CDP and PayAI (Solana fallback); Robinhood Chain and Arc via the facilitator named in https://x402warehouse.com/llms.txt
+- Settlement evidence and activity: no transaction hashes attached to this proposal; not provided here rather than estimated.
+- Ownership evidence: https://x402warehouse.com is the official website; its pages publish the contact address team@x402warehouse.com and link the X account https://x.com/x402warehouse . The payTo addresses above appear in the unpaid 402 challenge served by x402warehouse.com.
+- Public support channel: team@x402warehouse.com or https://x.com/x402warehouse
+- Operator: Van Born Labs (stated on https://x402warehouse.com/marketplace/)
