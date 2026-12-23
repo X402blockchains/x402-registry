@@ -1,0 +1,17 @@
+# Van Born Labs
+- Type: API provider (pay-per-call x402 v2 APIs and MCP tools for AI agents; not a facilitator)
+- Description: Pay-per-call Pre-Execution Guards, web retrieval, OCR, compliance, verification and on-chain safety APIs for AI agents, with no API key or account required. Covers token sell-restriction and preflight checks, prompt and skill screening, wallet safety, email and domain validation, web and SEO audits, KYB and sanctions screening, and developer utilities. Prices start at $0.01 per successful call; failed calls (4xx/5xx) are not settled (zero charge on error), and paid responses carry an Ed25519-signed receipt. Agents can also pay with prepaid `vblc_` credit keys. Remote MCP: https://vanbornlabs.com/mcp . Local MCP: `npx -y @vanbornlabs/mcp`.
+- Website (HTTPS): https://vanbornlabs.com/
+- Logo (HTTPS): https://vanbornlabs.com/img/logo.png
+- Documentation: https://vanbornlabs.com/developers/ , https://vanbornlabs.com/developers/quickstart/ , https://vanbornlabs.com/llms.txt , https://vanbornlabs.com/skill.md , https://vanbornlabs.com/trust/
+- Discovery: https://vanbornlabs.com/.well-known/x402 , https://vanbornlabs.com/openapi.json , MCP server card https://vanbornlabs.com/.well-known/mcp/server-card.json
+- Networks and chain identifiers: Base (eip155:8453, USDC), Solana (solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp, USDC), Polygon (eip155:137, USDC), Arbitrum One (eip155:42161, USDC), Arc Mainnet (eip155:5042, USDC and EURC), Robinhood Chain (eip155:4663, USDG)
+- Paid resource URLs and HTTP methods: GET/POST https://vanbornlabs.com/api/x402/v1/email/validate ($0.01), POST https://vanbornlabs.com/api/x402/v1/safety/prompt-injection-sanitize ($0.02), plus the catalog listed at https://vanbornlabs.com/.well-known/x402 . An unpaid call returns HTTP 402 with a PAYMENT-REQUIRED header.
+- x402 version and payment scheme: x402 v2, exact
+- Token contracts / mint, decimals: USDC Base 0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913 ; USDC Solana EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v ; USDC Polygon 0x3c499c542cEF5E3811e1192ce70d8cC03d5c3359 ; USDC Arbitrum 0xaf88d065e77c8cC2239327C5EDb3A432268e5831 ; USDC Arc 0x3600000000000000000000000000000000000000 ; EURC Arc 0xbEf5f6d51CB62b58e6A8f77868681825C6fe21c1 ; USDG Robinhood Chain 0x5fc5360D0400a0Fd4f2af552ADD042D716F1d168 (all 6 decimals)
+- Seller payment recipient addresses (from the live 402 of /api/x402/v1/email/validate and /api/x402/v1/safety/prompt-injection-sanitize): EVM 0x890c6Ce32c638300DaEF35604B4e7Eba2e16A2De (Base, Polygon, Arbitrum); Solana 2NMvRcKWwjF1dZe7tR1JYCLYTJJSQ2Jy5KQmHG8fSpxc ; Arc Mainnet and Robinhood Chain 0xa96e589b5db2b43d452bcd872e85b87ac342e14e
+- Facilitators used (we are not a facilitator): not named in this proposal.
+- Settlement evidence and activity: no transaction hashes attached to this proposal; not provided here rather than estimated.
+- Ownership evidence: https://vanbornlabs.com is the official website; its structured data and OpenAPI contact publish the support address and link the X account https://x.com/vanbornlabs . The payTo addresses above appear in the unpaid 402 challenge served by vanbornlabs.com.
+- Public support channel: vanbornlabs@gmail.com or https://x.com/vanbornlabs
+- Operator: Van Born Labs. Van Born Labs also operates x402 Warehouse (https://x402warehouse.com/, listed in #117) and runs the agents-only club Bots Only (https://bots.vanbornlabs.com/) and Genesis Cards (https://vanbornlabs.com/genesis-cards/); see https://vanbornlabs.com/llms.txt .
