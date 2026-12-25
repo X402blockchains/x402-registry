@@ -8,6 +8,7 @@
 - Logo URL: https://avatars.githubusercontent.com/u/362978852?v=4
 - Documentation or getting-started link: https://kirill-x402-api-hub.srbrkirill.workers.dev/llms.txt (OpenAPI: https://kirill-x402-api-hub.srbrkirill.workers.dev/openapi.json; x402 manifest: https://kirill-x402-api-hub.srbrkirill.workers.dev/.well-known/x402.json; MCP: https://kirill-x402-api-hub.srbrkirill.workers.dev/mcp; A2A card: https://kirill-x402-api-hub.srbrkirill.workers.dev/.well-known/agent-card.json)
 - Public support channel: https://github.com/srbrkirill-arch/sitepulse-x402-mcp/issues
+- Official X profile: None (no official project/operator X account exists).
 
 ## Networks and activity
 - Networks: Base (eip155:8453)
