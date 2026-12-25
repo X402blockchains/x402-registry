@@ -1,0 +1,17 @@
+# Baywick
+- Type: API provider (pay-per-call x402 v2 API; not a facilitator)
+- Description: UK house price data by postcode district for England and Wales, from HM Land Registry and other public sources. An area profile returns sold prices with local crime, schools, transport, flood risk and council tax. A budget comparison counts recorded sales that fit each budget across up to 25 districts. No account or API key.
+- Website (HTTPS): https://www.baywick.co.uk/
+- Logo (HTTPS): https://www.baywick.co.uk/icon.png
+- Documentation: https://www.baywick.co.uk/openapi.json
+- Discovery: https://www.baywick.co.uk/.well-known/x402 , https://www.baywick.co.uk/openapi.json
+- Networks and chain identifiers: Base (eip155:8453, USDC)
+- Paid resource URLs and HTTP methods: POST https://www.baywick.co.uk/x402/v1/area-profile/ ($0.05), POST https://www.baywick.co.uk/x402/v1/budget-matrix/ ($0.03). An unpaid call returns HTTP 402.
+- x402 version and payment scheme: x402 v2, exact
+- Token contracts / mint, decimals: USDC Base 0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913 (6 decimals)
+- Seller payment recipient addresses: 0x3D054A66d0c2A3dB1e13eB5eA2e29893ABA5E5Eb (Base), shown in the unpaid 402 response of both routes
+- Facilitators used (we are not a facilitator): Coinbase CDP
+- Settlement evidence and activity: launched on Base mainnet in December 2026. Settlements to the address above so far include the operator's own end-to-end test purchases, so they are not evidence of customer demand.
+- Ownership evidence: the payment address above is served in the 402 challenge and the manifest on www.baywick.co.uk
+- Public support channel: hello@baywick.co.uk
+- Operator: Baywick
