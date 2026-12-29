@@ -1,0 +1,190 @@
+{
+  "reviewedAt": "2026-12-29",
+  "reviewer": "X402blockchains",
+  "status": "Approved and published",
+  "projects": [
+    {
+      "id": "baseslip-payment-replay-cases",
+      "name": "BaseSlip Payment Replay Cases",
+      "website": "https://cholab.kr/make/replay/en/",
+      "logo": "/assets/listings-20261229/baseslip-payment-replay-cases.svg",
+      "logoSource": "https://cholab.kr/make/icon.svg",
+      "documentation": "https://cholab.kr/openapi.json",
+      "repository": "https://github.com/choterry77777-ux/baseslip",
+      "support": "https://github.com/choterry77777-ux/baseslip/issues",
+      "social": "",
+      "socialProfiles": [],
+      "description": "Synthetic payment-webhook and refund scenarios with expected balances for testing duplicate deliveries, refunds and conflicting identifiers.",
+      "reference": "https://github.com/X402blockchains/x402-registry/issues/136#issuecomment-8190212769",
+      "application": "https://github.com/X402blockchains/x402-registry/issues/136",
+      "networks": [
+        "Base"
+      ],
+      "chains": [
+        {
+          "id": "Base",
+          "label": "Base"
+        }
+      ],
+      "facilitator": "0xGasless · Base USDC · 0.05 / 1 USDC",
+      "services": [
+        {
+          "method": "GET",
+          "url": "https://cholab.kr/make/replay/v1/refunds"
+        },
+        {
+          "method": "GET",
+          "url": "https://cholab.kr/make/replay/v1/cases"
+        }
+      ],
+      "category": "APIs & data",
+      "approved": true,
+      "approvedAt": "2026-12-29",
+      "publicationBatch": "2026-12-29",
+      "reviewer": "X402blockchains",
+      "curated": false,
+      "order": 870,
+      "approvalScope": "Website, image, public support/source, ownership, free example and both unpaid quotes verified. Existing 0.05 USDC transfer succeeds to the quoted recipient. Paid client delivery remains unverified.",
+      "analyticsNote": "Basic directory listing. Existing transfer examples, where shown, are not total activity or independently verified customer purchases. Aggregate transactions, buyers and volume are not indexed for this profile.",
+      "metrics": {
+        "transactions": null,
+        "wallets": null,
+        "latest": null,
+        "attributed": false
+      },
+      "sampleOnly": true,
+      "activityConnected": false,
+      "generalOnly": true,
+      "resources": 0,
+      "evidence": [
+        {
+          "network": "Base",
+          "url": "https://basescan.org/tx/0x8d26f0712a58281e1293425dae2b109b3aebfe149b140857e3c95a8a5371fab9",
+          "transaction": "0x8d26f0712a58281e1293425dae2b109b3aebfe149b140857e3c95a8a5371fab9",
+          "amountUSDC": "0.05",
+          "kind": "Submitted merchant receipt; buyer source and client download unconfirmed",
+          "status": "Success"
+        }
+      ],
+      "profile": "https://x402blockchains.com/ai-agents-apps/?project=baseslip-payment-replay-cases"
+    },
+    {
+      "id": "span-atlas",
+      "name": "Span Atlas",
+      "website": "https://foldleaf-span-atlas.moistgrain257.chatgpt.site/",
+      "logo": "/assets/listings-20261229/span-atlas.svg",
+      "logoSource": "https://foldleaf-span-atlas.moistgrain257.chatgpt.site/favicon.svg",
+      "documentation": "https://foldleaf-span-atlas.moistgrain257.chatgpt.site/openapi.json",
+      "repository": "",
+      "support": "https://foldleaf-span-atlas.moistgrain257.chatgpt.site/review-x402.html#support",
+      "social": "",
+      "socialProfiles": [],
+      "description": "A fixed JSON dataset of 96 synthetic Unicode annotation tests with expected UTF-8, UTF-16, code-point and line/column ranges.",
+      "reference": "https://github.com/X402blockchains/x402-registry/issues/137#issuecomment-8190229774",
+      "application": "https://github.com/X402blockchains/x402-registry/issues/137",
+      "networks": [
+        "Base"
+      ],
+      "chains": [
+        {
+          "id": "Base",
+          "label": "Base"
+        }
+      ],
+      "facilitator": "Dexter · Base USDC · 0.01 USDC",
+      "services": [
+        {
+          "method": "GET",
+          "url": "https://foldleaf-span-atlas.moistgrain257.chatgpt.site/api/v1/offsets"
+        }
+      ],
+      "category": "APIs & data",
+      "approved": true,
+      "approvedAt": "2026-12-29",
+      "publicationBatch": "2026-12-29",
+      "reviewer": "X402blockchains",
+      "curated": false,
+      "order": 871,
+      "approvalScope": "Website, logo, docs, support, explicit first-party applicant authorization and 0.01 USDC quote verified. Existing transfer succeeds. Unicode-offset product only; no independent paid-delivery/customer verification.",
+      "analyticsNote": "Basic directory listing. Existing transfer examples, where shown, are not total activity or independently verified customer purchases. Aggregate transactions, buyers and volume are not indexed for this profile.",
+      "metrics": {
+        "transactions": null,
+        "wallets": null,
+        "latest": null,
+        "attributed": false
+      },
+      "sampleOnly": true,
+      "activityConnected": false,
+      "generalOnly": true,
+      "resources": 0,
+      "evidence": [
+        {
+          "network": "Base",
+          "url": "https://basescan.org/tx/0x054e119f882447fd094776a275cbda95ac44c301cb2da381e5e3a1e3cf406ccb",
+          "transaction": "0x054e119f882447fd094776a275cbda95ac44c301cb2da381e5e3a1e3cf406ccb",
+          "amountUSDC": "0.01",
+          "kind": "Submitted test-purchase reference; delivery and buyer identity not independently established",
+          "status": "Success"
+        }
+      ],
+      "profile": "https://x402blockchains.com/ai-agents-apps/?project=span-atlas"
+    },
+    {
+      "id": "paperquote-studio",
+      "name": "Paperquote Studio",
+      "website": "https://paperquote-studio.subtlehinny65.chatgpt.site/en",
+      "logo": "/assets/listings-20261229/paperquote-studio.svg",
+      "logoSource": "https://paperquote-studio.subtlehinny65.chatgpt.site/favicon.svg",
+      "documentation": "https://paperquote-studio.subtlehinny65.chatgpt.site/agents.txt",
+      "repository": "",
+      "support": "https://paperquote-studio.subtlehinny65.chatgpt.site/en/restock#inquiry",
+      "social": "",
+      "socialProfiles": [],
+      "description": "Shop quotation and restock-planning tools, with free browser examples and x402 downloads for an offline planner and editable quote workbook.",
+      "reference": "https://github.com/X402blockchains/x402-registry/issues/138#issuecomment-8190237448",
+      "application": "https://github.com/X402blockchains/x402-registry/issues/138",
+      "networks": [
+        "Base"
+      ],
+      "chains": [
+        {
+          "id": "Base",
+          "label": "Base"
+        }
+      ],
+      "facilitator": "0xArchive · Base USDC · 1 / 0.05 USDC",
+      "services": [
+        {
+          "method": "GET",
+          "url": "https://paperquote-studio.subtlehinny65.chatgpt.site/api/stockroom"
+        },
+        {
+          "method": "POST",
+          "url": "https://paperquote-studio.subtlehinny65.chatgpt.site/api/pricebook"
+        }
+      ],
+      "category": "APIs & data",
+      "approved": true,
+      "approvedAt": "2026-12-29",
+      "publicationBatch": "2026-12-29",
+      "reviewer": "X402blockchains",
+      "curated": false,
+      "order": 872,
+      "approvalScope": "Official site/logo/docs/inquiry, operator attribution and live quotes verified. Basic resource listing only; project-specific paid settlement/delivery unverified and not claimed.",
+      "analyticsNote": "Basic directory listing. Existing transfer examples, where shown, are not total activity or independently verified customer purchases. Aggregate transactions, buyers and volume are not indexed for this profile.",
+      "metrics": {
+        "transactions": null,
+        "wallets": null,
+        "latest": null,
+        "attributed": false
+      },
+      "sampleOnly": true,
+      "activityConnected": false,
+      "generalOnly": true,
+      "resources": 0,
+      "evidence": [],
+      "profile": "https://x402blockchains.com/ai-agents-apps/?project=paperquote-studio"
+    }
+  ],
+  "publication": "Published and checked on 29 December 2026. All three profiles appear in the homepage New Listings section."
+}
