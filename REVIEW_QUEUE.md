@@ -1,6 +1,35 @@
 # Listing review queue
 
-## Current queue snapshot — 30 December 2026
+## Current queue snapshot — 30 December 2026 (after approvals)
+
+Seven listing PRs have been approved and merged under X402blockchains for **six distinct projects**: Manteclaw, Baywick, x402 Weather Agent, BaseSlip, Base Rug-Check and SlipHaul. Baywick has one related PR in each repository and is counted once as a project.
+
+The [verified approval and merge record](approved/2026-12-30-reviewed-listings.json) contains the approved scopes, logos, official links, reviewed heads, review authors and merge SHAs. **Website publication is still pending for this batch.** The free BaseSlip developer tool is separate from the previously published BaseSlip Payment Replay Cases API.
+
+| Repository | Open PRs | Open issues | Listing records | Unlisted open threads |
+|---|---:|---:|---:|---:|
+| x402-registry | 17 | 23 | 39 | 36 |
+| awesome-x402 | 59 | 4 | 63 | 62 |
+| x402blockchain | 0 | 3 | 1 | 0 |
+| arc-x402-registry | 0 | 2 | 2 | 0 |
+| x402-solana-registry | 0 | 0 | 0 | 0 |
+| X402blockchains | 0 | 0 | 0 | 0 |
+| x402-examples | 0 | 0 | 0 | 0 |
+| **Total** | **76** | **32** | **105** | **98** |
+
+The live read-only counter returned **108 open conversations**, including three non-listing discussions and seven already-listed related records. The **98 unlisted open threads group into 92 application groups** after six related duplicates are accounted for. These open-thread totals exclude the six newly approved projects whose PRs are now closed; those six remain in the separate website-publication queue. Some application groups contain multiple products.
+
+The closed Baywick duplicate mapping is retired from the active counter policy; its relationship is preserved in the approval/follow-up records. No readiness, buyer, transaction or volume figure is inferred from these counts.
+
+### Specific unresolved corrections
+
+- **Agent Services:** the issue quotes product_csv_compare at 0.08 USDC, while the current catalog, service page and manifest say 0.01 USDC. The operator was asked to align the application before approval.
+- **KasGate:** clarify platform-fee calculation and fee-recipient/gateway roles across offered payment schemes.
+- **TALA:** replace the old HTML logo link still present in the proposed entry, and align the optional social-profile wording.
+
+No paid call or wallet action was performed. Manual metadata/documentation review was used; the merged PRs had no configured automated status/check runs. Approval and merging do not deploy the website or certify security, paid delivery or customer activity.
+
+## Earlier queue snapshot — 30 December 2026 (before approvals)
 
 This snapshot covers all seven public repositories. These are open conversations, not distinct-project or approval counts. The earlier snapshots are preserved below as history.
 
