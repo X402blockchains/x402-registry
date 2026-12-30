@@ -254,7 +254,7 @@
     {
       "name": "TALA",
       "application": "https://github.com/X402blockchains/awesome-x402/pull/106",
-      "reason": "Proposed entry still uses the old HTML logo response; align the final image and social-profile statement."
+      "reason": "Latest head 98f01699d11995d33aefe97b3e5bc36bff03ed3d accidentally removes the complete listing; its diff only adds an affiliation fragment. Restore the complete project entry with the working replacement logo. A corrected example was supplied."
     }
   ]
 }
