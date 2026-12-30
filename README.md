@@ -76,6 +76,7 @@ After approval, keep three separate checks in the listing record:
 | Review complete | Approval comment or merged proposal, approved scope and review date |
 | Website published | Exact public profile URL, working logo, correct official links and publication check date |
 | Activity connected | Data source, network, tracked addresses, measurement window and last successful refresh |
+| [Base Intel x402 API](https://x402-evm-utils.cloud.run) | Project Name |
 
 A merged proposal may still be awaiting website publication. If your approved project is missing, reply on the original proposal with the expected project name, approval link and website page checked. Do not open duplicate applications.
 
