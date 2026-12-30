@@ -19,7 +19,7 @@ body:
     id: links
     attributes:
       label: Project, links and ownership
-      description: Add a short description, official HTTPS website, working logo, docs, public support, X account (or None), and a public ownership/affiliation reference.
+      description: Add a short description, official HTTPS website, working logo, docs, public support, optional X account (or None), and a public ownership/affiliation reference.
     validations:
       required: true
   - type: textarea

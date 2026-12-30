@@ -8,6 +8,18 @@ body:
         Complete this form and select Submit new issue. A GitHub account is required, but no fork, code upload, payment or private access key is needed.
         This is a public review request. Do not include credentials, private contact details or signed payment authorizations.
         If you already applied, update that issue or pull request instead of submitting again.
+        Read the [completion checklist](https://github.com/X402blockchains/x402-registry/blob/main/docs/LISTING-COMPLETION.md). Basic inclusion and payment-activity verification are separate scopes; no new purchase is required.
+  - type: dropdown
+    id: review_scope
+    attributes:
+      label: Requested review scope
+      description: Choose the scope you want reviewed. Basic inclusion does not claim independently verified paid delivery or activity.
+      options:
+        - Basic website profile / resource inclusion
+        - Developer-resource guide reference
+        - Website profile plus existing payment-activity evidence review
+    validations:
+      required: true
   - type: input
     id: project
     attributes:
@@ -32,7 +44,7 @@ body:
     id: logo
     attributes:
       label: Public logo URL
-      description: A working HTTPS image URL.
+      description: A canonical HTTPS URL that returns an actual project image, not an HTML page or access error. Alternatively, give the project GitHub avatar URL and explicitly authorize its use.
     validations:
       required: true
   - type: textarea
@@ -60,9 +72,14 @@ body:
     id: evidence
     attributes:
       label: Settlement evidence and activity
-      description: Provide successful mainnet transaction links with matching redacted delivery evidence where available. Label operator tests. If evidence or activity is not available yet, say so; an incomplete payment review can remain pending. Never invent figures.
+      description: For payment-activity verification, link existing mainnet settlements with matching redacted route/result evidence where available and label operator tests. For basic inclusion, disclose unavailable evidence; it is not a requirement to create a sale. For a free tool, write Not applicable. Never invent figures or make a new payment solely for review.
     validations:
       required: true
+  - type: input
+    id: official_x
+    attributes:
+      label: Official X account (optional)
+      description: Link the official project/operator profile if available, or write None. A social account is not required.
   - type: textarea
     id: previous
     attributes:
