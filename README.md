@@ -46,6 +46,8 @@ Base, Solana, BNB Chain, Arc and other networks can be proposed. Keep supported 
 
 ## Maintainer review queue
 
+Need a fresh total? Run `python3 scripts/count_listing_queue.py`. The [read-only queue counter](docs/QUEUE-COUNTER.md) checks every configured repository and result page, separates PRs/issues and applies explicit duplicate/already-listed policy. Counts do not decide readiness. No recurring task is installed.
+
 [30 December 2026 follow-up index](reviews/2026-12-30-follow-ups.md) — 98 application groups contacted, with direct links to the posted checklists. New applicant replies must be reviewed separately; this index does not approve or publish a listing.
 
 See the [dated listing review queue](REVIEW_QUEUE.md) for open registry proposals, recent submissions and review follow-up guidance. The snapshot does not approve or publish a listing.

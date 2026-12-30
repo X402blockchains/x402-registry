@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "owner": "X402blockchains",
+  "reviewed_at": "2026-12-30",
+  "repositories": [
+    "x402-registry",
+    "awesome-x402",
+    "x402blockchain",
+    "X402blockchains",
+    "arc-x402-registry",
+    "x402-solana-registry",
+    "x402-examples"
+  ],
+  "non_listing": {
+    "x402-registry/33": "Settlement-rail category proposal; not a project listing application",
+    "x402blockchain/1": "Correction to an existing indexed record",
+    "x402blockchain/10": "Agent-discovery documentation suggestion"
+  },
+  "already_listed": {
+    "arc-x402-registry/1": "Nooscape is already in the public reviewed-project catalog",
+    "arc-x402-registry/2": "Nooscape is already in the public reviewed-project catalog",
+    "awesome-x402/20": "Screwtape.ai is already in the public reviewed-project catalog",
+    "x402-registry/113": "Scavenger Security Labs is already in the public reviewed-project catalog",
+    "x402-registry/82": "Scavenger Security Labs is already in the public reviewed-project catalog",
+    "x402-registry/16": "Grey Ridge Signals is already in the public reviewed-project catalog",
+    "x402blockchain/7": "Vextorium is already in the public reviewed-project catalog"
+  },
+  "related_applications": {
+    "awesome-x402/88": "x402-registry/105",
+    "awesome-x402/56": "x402-registry/87",
+    "awesome-x402/35": "x402-registry/73",
+    "awesome-x402/17": "x402-registry/36",
+    "awesome-x402/2": "x402-registry/1",
+    "awesome-x402/7": "awesome-x402/4",
+    "awesome-x402/120": "x402-registry/130"
+  }
+}
