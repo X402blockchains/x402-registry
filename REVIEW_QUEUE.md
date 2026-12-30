@@ -1,6 +1,39 @@
 # Listing review queue
 
-## Current queue snapshot — 29 November 2026
+## Current queue snapshot — 30 December 2026
+
+This snapshot covers all seven public repositories. These are open conversations, not distinct-project or approval counts. The earlier snapshots are preserved below as history.
+
+| Repository | Open pull requests | Open issues | Open listing-related records |
+| --- | ---: | ---: | ---: |
+| [awesome-x402](https://github.com/X402blockchains/awesome-x402/pulls) | 63 | 4 | 67 |
+| [x402-registry](https://github.com/X402blockchains/x402-registry/pulls) | 20 | 23 | 42 |
+| [x402blockchain](https://github.com/X402blockchains/x402blockchain/issues) | 0 | 3 | 1 |
+| [arc-x402-registry](https://github.com/X402blockchains/arc-x402-registry/issues) | 0 | 2 | 2 |
+| [x402-solana-registry](https://github.com/X402blockchains/x402-solana-registry) | 0 | 0 | 0 |
+| [X402blockchains](https://github.com/X402blockchains/X402blockchains) | 0 | 0 | 0 |
+| [x402-examples](https://github.com/X402blockchains/x402-examples) | 0 | 0 | 0 |
+| **Total** | **83** | **32** | **112** |
+
+Of 115 open conversations, three are maintenance/category discussions rather than listing applications. Seven listing-related records concern projects already in the public catalog. Grouping the remaining seven duplicate threads leaves **98 unlisted application groups across 105 threads**. Some groups contain several products; do not call this a count of individual tokens or products.
+
+### Follow-ups and new replies
+
+All 98 canonical groups received a project-specific completion request on 30 December. The [verified follow-up index](reviews/2026-12-30-follow-ups.md) links every posted comment. See the [completion guide](docs/LISTING-COMPLETION.md) for the final profile fields and reply format.
+
+Six applicants replied during/after the batch: Manteclaw, Baywick, Weather Agent, BaseSlip, KasGate and TALA. These replies supply corrections for review; a reply does not itself approve, merge or publish a listing. Check the latest conversation before repeating an earlier missing-item request.
+
+BaseSlip Payment Replay Cases, Span Atlas and Paperquote Studio were published on 29 December and are completed records. The free BaseSlip receipt-checking developer tool is a separate application from BaseSlip Payment Replay Cases.
+
+### Counting and decisions
+
+- Keep raw GitHub records, canonical application groups and individually listed products separate.
+- Exclude maintenance issues and already-listed related records before reporting the unlisted queue.
+- For basic resource inclusion, do not require a new purchase, customer-volume claim or creation of an X account.
+- A working image must return image content. A reachable documentation page, HTTP 402 challenge or clean merge alone does not prove a complete website profile, successful paid delivery or facilitator settlement.
+- Link the final approval, publication URL and activity source separately. Preserve dated historical observations and update them when applicants supply corrections.
+
+## Historical snapshot — 29 November 2026
 
 Checked in Asia/Kuala_Lumpur. This is a count of open GitHub conversations, not an approval count or a list of distinct projects. Website-only applications are excluded.
 
