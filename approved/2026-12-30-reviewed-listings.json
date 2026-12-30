@@ -3,8 +3,8 @@
   "reviewed_by": "X402blockchains",
   "project_count": 6,
   "merged_pull_request_count": 7,
-  "website_deployed": false,
-  "scope": "Basic resource/developer-profile inclusion only; source and evidence checks were read-only. No new payments. Website publication is a separate next step.",
+  "website_deployed": true,
+  "scope": "Basic resource/developer-profile inclusion only; source and evidence checks were read-only. No new payments. All six profiles are published in New Listings; aggregate payment activity remains unverified.",
   "projects": [
     {
       "id": "manteclaw",
@@ -24,7 +24,7 @@
       "category": "API",
       "primary_application": "x402-registry/47",
       "decision": "approved_basic_resource",
-      "publication_status": "approved_not_published",
+      "publication_status": "published",
       "approved_scope": "Basic resource inclusion for the submitted Base and Solana API references only. The authorized project avatar, official links, two proposal files and revised scope were checked. Current catalogs and documentation are accessible; endpoint counts remain dated applicant reports. Historical Base transfers are not verified customer activity or matched service delivery; no verified Solana customer settlement is claimed. XRPL, Cardano and Polygon are excluded from this approval.",
       "merged_applications": [
         {
@@ -44,7 +44,8 @@
       "transactions": null,
       "volume": null,
       "unique_buyers": null,
-      "is_facilitator": false
+      "is_facilitator": false,
+      "profile_url": "https://x402blockchains.com/ai-agents-apps/?project=manteclaw"
     },
     {
       "id": "baywick",
@@ -60,7 +61,7 @@
       "category": "API",
       "primary_application": "x402-registry/130",
       "decision": "approved_basic_resource",
-      "publication_status": "approved_not_published",
+      "publication_status": "published",
       "approved_scope": "Basic Base mainnet resource profile for the area-profile and budget-matrix APIs, x402 v2 exact USDC. Site, PNG logo, documentation, manifest, public support and unsigned 0.05/0.03 USDC offers were checked. X: None and resource-only scope are confirmed. Sample figures are illustrative; paid delivery, customer demand and payment activity are not independently verified. Related awesome-x402#120 is the same project.",
       "merged_applications": [
         {
@@ -92,7 +93,8 @@
       "transactions": null,
       "volume": null,
       "unique_buyers": null,
-      "is_facilitator": false
+      "is_facilitator": false,
+      "profile_url": "https://x402blockchains.com/ai-agents-apps/?project=baywick"
     },
     {
       "id": "x402-weather-agent",
@@ -109,7 +111,7 @@
       "category": "API",
       "primary_application": "x402-registry/134",
       "decision": "approved_basic_resource",
-      "publication_status": "approved_not_published",
+      "publication_status": "published",
       "approved_scope": "Basic resource profile for the submitted Base/Celo weather API references. Website, PNG logo, guide, OpenAPI, discovery and corrected proposal scope were checked. /minipay plain transfers are excluded. The historical Celo /briefing reference remains an operator test with no retained raw result; it does not establish customer activity, Base settlement, other-route delivery or aggregate usage.",
       "merged_applications": [
         {
@@ -129,7 +131,8 @@
       "transactions": null,
       "volume": null,
       "unique_buyers": null,
-      "is_facilitator": false
+      "is_facilitator": false,
+      "profile_url": "https://x402blockchains.com/ai-agents-apps/?project=x402-weather-agent"
     },
     {
       "id": "baseslip",
@@ -145,7 +148,7 @@
       "category": "Read-only developer tool",
       "primary_application": "awesome-x402/125",
       "decision": "approved_basic_resource",
-      "publication_status": "approved_not_published",
+      "publication_status": "published",
       "approved_scope": "Free, read-only developer-tool reference and basic profile preparation. The canonical PNG logo, homepage, browser checker, repository/guide, public support and X: None confirmation were checked. Base is its data-verification network; payment configuration is Not applicable. No own-service settlement or volume claim is approved. BaseSlip Payment Replay Cases is a separate already-listed API.",
       "merged_applications": [
         {
@@ -165,7 +168,8 @@
       "transactions": null,
       "volume": null,
       "unique_buyers": null,
-      "is_facilitator": false
+      "is_facilitator": false,
+      "profile_url": "https://x402blockchains.com/ai-agents-apps/?project=baseslip"
     },
     {
       "id": "base-rug-check",
@@ -181,7 +185,7 @@
       "category": "API",
       "primary_application": "awesome-x402/134",
       "decision": "approved_basic_resource",
-      "publication_status": "approved_not_published",
+      "publication_status": "published",
       "approved_scope": "Basic resource reference for the submitted Base token-screening API features, not a facilitator. The former root 404 is resolved; homepage, PNG logo, documentation, OpenAPI, public support/ownership reference, health and discovery were checked. Keep the entry to the token-screening/pre-trade/liquidity-watch scope it describes; do not extend its quoted range to other catalog bundles. Automated verdicts are data screens, not independent audits or safety guarantees. No customer-volume or independently verified paid-delivery claim is approved.",
       "merged_applications": [
         {
@@ -201,7 +205,8 @@
       "transactions": null,
       "volume": null,
       "unique_buyers": null,
-      "is_facilitator": false
+      "is_facilitator": false,
+      "profile_url": "https://x402blockchains.com/ai-agents-apps/?project=base-rug-check"
     },
     {
       "id": "sliphaul",
@@ -217,7 +222,7 @@
       "category": "API",
       "primary_application": "awesome-x402/111",
       "decision": "approved_basic_resource",
-      "publication_status": "approved_not_published",
+      "publication_status": "published",
       "approved_scope": "Basic resource reference for the 17 documented x402 v2 Base USDC freight-paperwork API routes at the submitted prices. Website, PNG logo, developer guide, OpenAPI, 17-route manifest, terms/operator/support and corrected README entry were checked. The separate MCP tools use prepaid API-key access and must not be represented as x402 per-call tool settlements. Paperwork outputs are drafts/tools; no paid delivery, legal/compliance result or customer volume is independently certified.",
       "merged_applications": [
         {
@@ -237,7 +242,8 @@
       "transactions": null,
       "volume": null,
       "unique_buyers": null,
-      "is_facilitator": false
+      "is_facilitator": false,
+      "profile_url": "https://x402blockchains.com/ai-agents-apps/?project=sliphaul"
     }
   ],
   "pending_with_specific_corrections": [
@@ -256,5 +262,15 @@
       "application": "https://github.com/X402blockchains/awesome-x402/pull/106",
       "reason": "Latest head 98f01699d11995d33aefe97b3e5bc36bff03ed3d accidentally removes the complete listing; its diff only adds an affiliation fragment. Restore the complete project entry with the working replacement logo. A corrected example was supplied."
     }
-  ]
+  ],
+  "published_at": "2026-12-30",
+  "website": "https://x402blockchains.com/",
+  "publication_section": "New Listings",
+  "publication_verification": {
+    "catalog_profiles": 127,
+    "new_listing_rows": 32,
+    "existing_profiles_preserved": 121,
+    "official_logos_checked": true,
+    "cloudflare_deployment": "5bf69fc736e44ca9b340c24aec35f3d8"
+  }
 }
