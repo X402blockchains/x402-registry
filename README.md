@@ -24,6 +24,8 @@ Using the website application too? Copy your pull-request link and paste it into
 
 ## What should I provide?
 
+Working through a review comment? Use the [listing-completion checklist and reply format](docs/LISTING-COMPLETION.md). It separates a basic website profile from developer-resource, facilitator and payment-activity review.
+
 | Every project | Only when applicable |
 |---|---|
 | Project name and a short description | App contracts, program IDs or receiving wallets, with network names |
@@ -43,6 +45,8 @@ Prepare your project links and ownership, supported payments, API/access instruc
 Base, Solana, BNB Chain, Arc and other networks can be proposed. Keep supported mainnets separate from testnet or planned support. Official X account unavailable? State **None**. No payment or repository fork is needed to apply. Existing applications remain valid: update their original thread.
 
 ## Maintainer review queue
+
+[30 December 2026 follow-up index](reviews/2026-12-30-follow-ups.md) — 98 application groups contacted, with direct links to the posted checklists. New applicant replies must be reviewed separately; this index does not approve or publish a listing.
 
 See the [dated listing review queue](REVIEW_QUEUE.md) for open registry proposals, recent submissions and review follow-up guidance. The snapshot does not approve or publish a listing.
 
