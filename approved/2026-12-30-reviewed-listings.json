@@ -1,0 +1,260 @@
+{
+  "reviewed_at": "2026-12-30",
+  "reviewed_by": "X402blockchains",
+  "project_count": 6,
+  "merged_pull_request_count": 7,
+  "website_deployed": false,
+  "scope": "Basic resource/developer-profile inclusion only; source and evidence checks were read-only. No new payments. Website publication is a separate next step.",
+  "projects": [
+    {
+      "id": "manteclaw",
+      "name": "Manteclaw",
+      "website": "https://manteclaw-x402.fly.dev/catalog",
+      "logo": "https://github.com/manteclaw.png",
+      "docs": "https://manteclaw-x402.fly.dev/openapi.json",
+      "additional_docs": [
+        "https://manteclaw-x402-solana.fly.dev/openapi.json"
+      ],
+      "support": "https://github.com/manteclaw/manteclaw-x402",
+      "official_x": "https://x.com/Manteclaw0",
+      "networks": [
+        "Base",
+        "Solana"
+      ],
+      "category": "API",
+      "primary_application": "x402-registry/47",
+      "decision": "approved_basic_resource",
+      "publication_status": "approved_not_published",
+      "approved_scope": "Basic resource inclusion for the submitted Base and Solana API references only. The authorized project avatar, official links, two proposal files and revised scope were checked. Current catalogs and documentation are accessible; endpoint counts remain dated applicant reports. Historical Base transfers are not verified customer activity or matched service delivery; no verified Solana customer settlement is claimed. XRPL, Cardano and Polygon are excluded from this approval.",
+      "merged_applications": [
+        {
+          "key": "x402-registry/47",
+          "name": "Manteclaw",
+          "merged": true,
+          "state": "closed",
+          "merge_sha": "52e2784ba5e8884c7b5815c1532eff6ae1a15f3c",
+          "merged_by": "X402blockchains",
+          "review_state": "APPROVED",
+          "review_author": "X402blockchains",
+          "url": "https://github.com/X402blockchains/x402-registry/pull/47",
+          "head": "6e31b75c6971e09798f5357a8950273ecdceedd1"
+        }
+      ],
+      "activity_status": "not_independently_verified",
+      "transactions": null,
+      "volume": null,
+      "unique_buyers": null,
+      "is_facilitator": false
+    },
+    {
+      "id": "baywick",
+      "name": "Baywick",
+      "website": "https://www.baywick.co.uk/",
+      "logo": "https://www.baywick.co.uk/icon.png",
+      "docs": "https://www.baywick.co.uk/openapi.json",
+      "support": "https://www.baywick.co.uk/contact/",
+      "official_x": null,
+      "networks": [
+        "Base"
+      ],
+      "category": "API",
+      "primary_application": "x402-registry/130",
+      "decision": "approved_basic_resource",
+      "publication_status": "approved_not_published",
+      "approved_scope": "Basic Base mainnet resource profile for the area-profile and budget-matrix APIs, x402 v2 exact USDC. Site, PNG logo, documentation, manifest, public support and unsigned 0.05/0.03 USDC offers were checked. X: None and resource-only scope are confirmed. Sample figures are illustrative; paid delivery, customer demand and payment activity are not independently verified. Related awesome-x402#120 is the same project.",
+      "merged_applications": [
+        {
+          "key": "x402-registry/130",
+          "name": "Baywick",
+          "merged": true,
+          "state": "closed",
+          "merge_sha": "76376c31280c2df7cd3e01ba8bd5b2132164759f",
+          "merged_by": "X402blockchains",
+          "review_state": "APPROVED",
+          "review_author": "X402blockchains",
+          "url": "https://github.com/X402blockchains/x402-registry/pull/130",
+          "head": "bf699aa4759a79f5035121661d54f5578869b3ca"
+        },
+        {
+          "key": "awesome-x402/120",
+          "name": "Baywick",
+          "merged": true,
+          "state": "closed",
+          "merge_sha": "46bf4e1cc573dc000111628c4ce6ee27a1db347f",
+          "merged_by": "X402blockchains",
+          "review_state": "APPROVED",
+          "review_author": "X402blockchains",
+          "url": "https://github.com/X402blockchains/awesome-x402/pull/120",
+          "head": "d567961e33ead28fb836e7c30533a0216a3b3ecb"
+        }
+      ],
+      "activity_status": "not_independently_verified",
+      "transactions": null,
+      "volume": null,
+      "unique_buyers": null,
+      "is_facilitator": false
+    },
+    {
+      "id": "x402-weather-agent",
+      "name": "x402 Weather Agent",
+      "website": "https://x402-weather-agent.onrender.com",
+      "logo": "https://raw.githubusercontent.com/pedieth/x402-weather-agent/main/assets/logo.png",
+      "docs": "https://x402-weather-agent.onrender.com/llms.txt",
+      "support": "https://github.com/pedieth/x402-weather-agent/issues",
+      "official_x": null,
+      "networks": [
+        "Base",
+        "Celo"
+      ],
+      "category": "API",
+      "primary_application": "x402-registry/134",
+      "decision": "approved_basic_resource",
+      "publication_status": "approved_not_published",
+      "approved_scope": "Basic resource profile for the submitted Base/Celo weather API references. Website, PNG logo, guide, OpenAPI, discovery and corrected proposal scope were checked. /minipay plain transfers are excluded. The historical Celo /briefing reference remains an operator test with no retained raw result; it does not establish customer activity, Base settlement, other-route delivery or aggregate usage.",
+      "merged_applications": [
+        {
+          "key": "x402-registry/134",
+          "name": "x402 Weather Agent",
+          "merged": true,
+          "state": "closed",
+          "merge_sha": "36c85200ec7d9301d0970a5c94a0e70d5d35c7fe",
+          "merged_by": "X402blockchains",
+          "review_state": "APPROVED",
+          "review_author": "X402blockchains",
+          "url": "https://github.com/X402blockchains/x402-registry/pull/134",
+          "head": "5f91d5e448e5a415c2f11d22e6f062624bf5bcf4"
+        }
+      ],
+      "activity_status": "not_independently_verified",
+      "transactions": null,
+      "volume": null,
+      "unique_buyers": null,
+      "is_facilitator": false
+    },
+    {
+      "id": "baseslip",
+      "name": "BaseSlip",
+      "website": "https://cholab.kr/baseslip/en/",
+      "logo": "https://cholab.kr/baseslip/baseslip-logo.png",
+      "docs": "https://github.com/choterry77777-ux/baseslip#check-a-public-x402-v2-settlement-response",
+      "support": "https://github.com/choterry77777-ux/baseslip/issues",
+      "official_x": null,
+      "networks": [
+        "Base"
+      ],
+      "category": "Read-only developer tool",
+      "primary_application": "awesome-x402/125",
+      "decision": "approved_basic_resource",
+      "publication_status": "approved_not_published",
+      "approved_scope": "Free, read-only developer-tool reference and basic profile preparation. The canonical PNG logo, homepage, browser checker, repository/guide, public support and X: None confirmation were checked. Base is its data-verification network; payment configuration is Not applicable. No own-service settlement or volume claim is approved. BaseSlip Payment Replay Cases is a separate already-listed API.",
+      "merged_applications": [
+        {
+          "key": "awesome-x402/125",
+          "name": "BaseSlip",
+          "merged": true,
+          "state": "closed",
+          "merge_sha": "074718586fe3b2001e7048cd414e8ee2526e08e3",
+          "merged_by": "X402blockchains",
+          "review_state": "APPROVED",
+          "review_author": "X402blockchains",
+          "url": "https://github.com/X402blockchains/awesome-x402/pull/125",
+          "head": "b9d0f37c172d367f04d48daee54a4ef5139b9e11"
+        }
+      ],
+      "activity_status": "not_independently_verified",
+      "transactions": null,
+      "volume": null,
+      "unique_buyers": null,
+      "is_facilitator": false
+    },
+    {
+      "id": "base-rug-check",
+      "name": "Base Rug-Check",
+      "website": "https://marvelous-turbo-tabs.replit.app/",
+      "logo": "https://marvelous-turbo-tabs.replit.app/logo.png",
+      "docs": "https://marvelous-turbo-tabs.replit.app/llms.txt",
+      "support": "https://github.com/cwhdx/base-rugcheck-x402/issues",
+      "official_x": null,
+      "networks": [
+        "Base"
+      ],
+      "category": "API",
+      "primary_application": "awesome-x402/134",
+      "decision": "approved_basic_resource",
+      "publication_status": "approved_not_published",
+      "approved_scope": "Basic resource reference for the submitted Base token-screening API features, not a facilitator. The former root 404 is resolved; homepage, PNG logo, documentation, OpenAPI, public support/ownership reference, health and discovery were checked. Keep the entry to the token-screening/pre-trade/liquidity-watch scope it describes; do not extend its quoted range to other catalog bundles. Automated verdicts are data screens, not independent audits or safety guarantees. No customer-volume or independently verified paid-delivery claim is approved.",
+      "merged_applications": [
+        {
+          "key": "awesome-x402/134",
+          "name": "Base Rug-Check",
+          "merged": true,
+          "state": "closed",
+          "merge_sha": "fd0df8256bcca07a79d3139c566f0023e66a5761",
+          "merged_by": "X402blockchains",
+          "review_state": "APPROVED",
+          "review_author": "X402blockchains",
+          "url": "https://github.com/X402blockchains/awesome-x402/pull/134",
+          "head": "8b58ad96d1e02c85d94a548dcdbb5d1b574a53a5"
+        }
+      ],
+      "activity_status": "not_independently_verified",
+      "transactions": null,
+      "volume": null,
+      "unique_buyers": null,
+      "is_facilitator": false
+    },
+    {
+      "id": "sliphaul",
+      "name": "SlipHaul",
+      "website": "https://sliphaul.com/",
+      "logo": "https://sliphaul.com/icon-512.png",
+      "docs": "https://sliphaul.com/developers",
+      "support": "https://sliphaul.com/terms",
+      "official_x": null,
+      "networks": [
+        "Base"
+      ],
+      "category": "API",
+      "primary_application": "awesome-x402/111",
+      "decision": "approved_basic_resource",
+      "publication_status": "approved_not_published",
+      "approved_scope": "Basic resource reference for the 17 documented x402 v2 Base USDC freight-paperwork API routes at the submitted prices. Website, PNG logo, developer guide, OpenAPI, 17-route manifest, terms/operator/support and corrected README entry were checked. The separate MCP tools use prepaid API-key access and must not be represented as x402 per-call tool settlements. Paperwork outputs are drafts/tools; no paid delivery, legal/compliance result or customer volume is independently certified.",
+      "merged_applications": [
+        {
+          "key": "awesome-x402/111",
+          "name": "SlipHaul",
+          "merged": true,
+          "state": "closed",
+          "merge_sha": "86a4f8f3764594026571cb874ddde137f2681e51",
+          "merged_by": "X402blockchains",
+          "review_state": "APPROVED",
+          "review_author": "X402blockchains",
+          "url": "https://github.com/X402blockchains/awesome-x402/pull/111",
+          "head": "2ecbc2e3e9af4cb068574b2defe541e65993e77b"
+        }
+      ],
+      "activity_status": "not_independently_verified",
+      "transactions": null,
+      "volume": null,
+      "unique_buyers": null,
+      "is_facilitator": false
+    }
+  ],
+  "pending_with_specific_corrections": [
+    {
+      "name": "Agent Services",
+      "application": "https://github.com/X402blockchains/x402-registry/issues/114",
+      "reason": "Application price 0.08 USDC differs from current catalog, service page and manifest price 0.01 USDC."
+    },
+    {
+      "name": "KasGate",
+      "application": "https://github.com/X402blockchains/awesome-x402/pull/112",
+      "reason": "Platform-fee calculation/recipient-role explanation remains unresolved."
+    },
+    {
+      "name": "TALA",
+      "application": "https://github.com/X402blockchains/awesome-x402/pull/106",
+      "reason": "Proposed entry still uses the old HTML logo response; align the final image and social-profile statement."
+    }
+  ]
+}
