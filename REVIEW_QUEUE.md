@@ -25,7 +25,7 @@ The closed Baywick duplicate mapping is retired from the active counter policy; 
 
 - **Agent Services:** the issue quotes product_csv_compare at 0.08 USDC, while the current catalog, service page and manifest say 0.01 USDC. The operator was asked to align the application before approval.
 - **KasGate:** clarify platform-fee calculation and fee-recipient/gateway roles across offered payment schemes.
-- **TALA:** replace the old HTML logo link still present in the proposed entry, and align the optional social-profile wording.
+- **TALA:** the latest head 98f01699d11995d33aefe97b3e5bc36bff03ed3d accidentally removes the full listing and leaves only an affiliation fragment. Changes were requested, with a complete corrected entry supplied in the PR; restore the entry before approval.
 
 No paid call or wallet action was performed. Manual metadata/documentation review was used; the merged PRs had no configured automated status/check runs. Approval and merging do not deploy the website or certify security, paid delivery or customer activity.
 
