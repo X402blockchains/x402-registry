@@ -23,6 +23,8 @@ All 98 canonical groups received a project-specific completion request on 30 Dec
 
 Six applicants replied during/after the batch: Manteclaw, Baywick, Weather Agent, BaseSlip, KasGate and TALA. These replies supply corrections for review; a reply does not itself approve, merge or publish a listing. Check the latest conversation before repeating an earlier missing-item request.
 
+The [six-applicant correction recheck](reviews/2026-12-30-correction-rechecks.md) records verified image/documentation corrections, four sets of answered metadata questions and the remaining KasGate fee-description and TALA proposal-link fixes. These are review observations, not publication decisions.
+
 BaseSlip Payment Replay Cases, Span Atlas and Paperquote Studio were published on 29 December and are completed records. The free BaseSlip receipt-checking developer tool is a separate application from BaseSlip Payment Replay Cases.
 
 ### Counting and decisions
