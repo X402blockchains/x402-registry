@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "owner": "X402blockchains",
-  "reviewed_at": "2026-12-30",
+  "reviewed_at": "2027-01-01",
   "repositories": [
     "x402-registry",
     "awesome-x402",
@@ -23,7 +23,8 @@
     "x402-registry/113": "Scavenger Security Labs is already in the public reviewed-project catalog",
     "x402-registry/82": "Scavenger Security Labs is already in the public reviewed-project catalog",
     "x402-registry/16": "Grey Ridge Signals is already in the public reviewed-project catalog",
-    "x402blockchain/7": "Vextorium is already in the public reviewed-project catalog"
+    "x402blockchain/7": "Vextorium is already in the public reviewed-project catalog",
+    "x402-solana-registry/3": "AgentNuma basic directory/platform profile is published; related general and resource applications are completed. This is not paid Solana delivery/facilitator verification."
   },
   "related_applications": {
     "awesome-x402/88": "x402-registry/105",
@@ -31,6 +32,7 @@
     "awesome-x402/35": "x402-registry/73",
     "awesome-x402/17": "x402-registry/36",
     "awesome-x402/2": "x402-registry/1",
-    "awesome-x402/7": "awesome-x402/4"
+    "awesome-x402/7": "awesome-x402/4",
+    "x402-registry/140": "x402-registry/125"
   }
 }

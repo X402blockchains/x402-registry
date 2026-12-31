@@ -1,6 +1,29 @@
 # Listing review queue
 
-## Current queue snapshot — 30 December 2026 (after approvals)
+## Current queue snapshot — 1 January 2027
+
+**Twelve distinct projects are approved and published** in [New Listings](https://x402blockchains.com/#new-reviewed-listings). The [publication record](approved/2027-01-01-reviewed-listings.json) includes the canonical profile URLs and review scope. Eight applicant PRs in awesome-x402 were merged with their original commit ancestry, and [registry PR #144](https://github.com/X402blockchains/x402-registry/pull/144) preserves the four issue-based proposals. Issues #143, #142, #141 and #114 are completed.
+
+SOLQUANT-402 and Moni Watch Cloud share one PR. AgentNuma's general, resource and Solana applications are one project. Its existing Solana thread now refers to an already-published basic directory profile, not a newly pending project; stronger payment claims remain unverified.
+
+| Repository | Open PRs | Open issues | Listing records | Unlisted threads |
+| --- | ---: | ---: | ---: | ---: |
+| x402-registry | 18 | 22 | 39 | 36 |
+| x402blockchain | 0 | 3 | 1 | 0 |
+| X402blockchains | 0 | 0 | 0 | 0 |
+| awesome-x402 | 55 | 4 | 59 | 58 |
+| x402-examples | 0 | 0 | 0 | 0 |
+| arc-x402-registry | 0 | 2 | 2 | 0 |
+| x402-solana-registry | 0 | 1 | 1 | 0 |
+| **Total** | **73** | **32** | **102** | **94** |
+
+The 105 open conversations contain three non-listing discussions and eight already-listed related records. The remaining **94 unlisted threads group into 87 canonical application groups**. Some groups contain several products. These counts do not decide readiness.
+
+TALA by Lille and Master AI Labs still need merge-conflict resolution. Project Opbou needs its proposed price range reconciled with the current catalog. These three are outside the newly published batch. Existing scopes, historical approvals and payment/activity limitations remain in force.
+
+---
+
+## Prior queue snapshot — 30 December 2026 (after approvals)
 
 Seven listing PRs have been approved and merged under X402blockchains for **six distinct projects**: Manteclaw, Baywick, x402 Weather Agent, BaseSlip, Base Rug-Check and SlipHaul. Baywick has one related PR in each repository and is counted once as a project.
 
