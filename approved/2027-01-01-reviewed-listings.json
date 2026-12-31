@@ -3,7 +3,7 @@
   "approvedAt": "2026-12-31T22:05:16.941Z",
   "reviewer": "X402blockchains",
   "scope": "Basic directory/profile inclusion",
-  "publicationStatus": "Pending separate website publication",
+  "publicationStatus": "Published",
   "projects": [
     {
       "id": "rulebench-studio",
@@ -17,7 +17,8 @@
       ],
       "scope": "Basic Base API profile; no independent activity claim.",
       "application": "https://github.com/X402blockchains/x402-registry/issues/143",
-      "approval": "https://github.com/X402blockchains/x402-registry/issues/143#issuecomment-8266225766"
+      "approval": "https://github.com/X402blockchains/x402-registry/issues/143#issuecomment-8266225766",
+      "profileURL": "https://x402blockchains.com/ai-agents-apps/?project=rulebench-studio"
     },
     {
       "id": "agentnuma",
@@ -32,7 +33,8 @@
       ],
       "scope": "One project across three applications; directory/platform and scheme resource only, not facilitator or verified settlements.",
       "application": "https://github.com/X402blockchains/x402-registry/issues/142",
-      "approval": "https://github.com/X402blockchains/x402-registry/issues/142#issuecomment-8266226929"
+      "approval": "https://github.com/X402blockchains/x402-registry/issues/142#issuecomment-8266226929",
+      "profileURL": "https://x402blockchains.com/ai-agents-apps/?project=agentnuma"
     },
     {
       "id": "freshness-oracle",
@@ -46,7 +48,8 @@
       ],
       "scope": "Basic Base API/resource profile; no mainnet settlement or signature-security certification.",
       "application": "https://github.com/X402blockchains/x402-registry/issues/141",
-      "approval": "https://github.com/X402blockchains/x402-registry/issues/141#issuecomment-8266228340"
+      "approval": "https://github.com/X402blockchains/x402-registry/issues/141#issuecomment-8266228340",
+      "profileURL": "https://x402blockchains.com/ai-agents-apps/?project=freshness-oracle"
     },
     {
       "id": "agent-services",
@@ -60,7 +63,8 @@
       ],
       "scope": "Price corrected to 0.01 USDC / 10000 atomic and aligned in current catalog and discovery.",
       "application": "https://github.com/X402blockchains/x402-registry/issues/114",
-      "approval": "https://github.com/X402blockchains/x402-registry/issues/114#issuecomment-8266229573"
+      "approval": "https://github.com/X402blockchains/x402-registry/issues/114#issuecomment-8266229573",
+      "profileURL": "https://x402blockchains.com/ai-agents-apps/?project=agent-services"
     },
     {
       "id": "aether-chain-client",
@@ -74,7 +78,8 @@
       ],
       "scope": "Free TypeScript developer client only, cosmos:aether-1; no public facilitator or indexed-chain claim.",
       "application": "https://github.com/X402blockchains/awesome-x402/pull/144",
-      "approval": "https://github.com/X402blockchains/awesome-x402/pull/144#pullrequestreview-6579061862"
+      "approval": "https://github.com/X402blockchains/awesome-x402/pull/144#pullrequestreview-6579061862",
+      "profileURL": "https://x402blockchains.com/ai-agents-apps/?project=aether-chain-client"
     },
     {
       "id": "sato-agent",
@@ -91,7 +96,8 @@
       ],
       "scope": "Free CLI/local MCP developer-tool profile; no facilitator or payment-activity approval.",
       "application": "https://github.com/X402blockchains/awesome-x402/pull/130",
-      "approval": "https://github.com/X402blockchains/awesome-x402/pull/130#pullrequestreview-6579065815"
+      "approval": "https://github.com/X402blockchains/awesome-x402/pull/130#pullrequestreview-6579065815",
+      "profileURL": "https://x402blockchains.com/ai-agents-apps/?project=sato-agent"
     },
     {
       "id": "nfa-data",
@@ -105,7 +111,8 @@
       ],
       "scope": "Basic Base merchant API profile; sourced samples are not paid-delivery evidence.",
       "application": "https://github.com/X402blockchains/awesome-x402/pull/129",
-      "approval": "https://github.com/X402blockchains/awesome-x402/pull/129#pullrequestreview-6579066616"
+      "approval": "https://github.com/X402blockchains/awesome-x402/pull/129#pullrequestreview-6579066616",
+      "profileURL": "https://x402blockchains.com/ai-agents-apps/?project=nfa-data"
     },
     {
       "id": "swaprail",
@@ -119,7 +126,8 @@
       ],
       "scope": "Basic merchant data/unsigned-builder profile; Base payment rail distinct from 10 data networks.",
       "application": "https://github.com/X402blockchains/awesome-x402/pull/126",
-      "approval": "https://github.com/X402blockchains/awesome-x402/pull/126#pullrequestreview-6579067358"
+      "approval": "https://github.com/X402blockchains/awesome-x402/pull/126#pullrequestreview-6579067358",
+      "profileURL": "https://x402blockchains.com/ai-agents-apps/?project=swaprail"
     },
     {
       "id": "market-regime-signals",
@@ -135,7 +143,8 @@
       ],
       "scope": "Basic read-only merchant API profile; observed three-network unsigned quote, no settlement verification.",
       "application": "https://github.com/X402blockchains/awesome-x402/pull/124",
-      "approval": "https://github.com/X402blockchains/awesome-x402/pull/124#pullrequestreview-6579068195"
+      "approval": "https://github.com/X402blockchains/awesome-x402/pull/124#pullrequestreview-6579068195",
+      "profileURL": "https://x402blockchains.com/ai-agents-apps/?project=market-regime-signals"
     },
     {
       "id": "kasgate",
@@ -149,7 +158,8 @@
       ],
       "scope": "Basic Kaspa resource/API/SDK/MCP scope; fee minimum and scheme-specific totals documented, no separate facilitator approval.",
       "application": "https://github.com/X402blockchains/awesome-x402/pull/112",
-      "approval": "https://github.com/X402blockchains/awesome-x402/pull/112#pullrequestreview-6579069139"
+      "approval": "https://github.com/X402blockchains/awesome-x402/pull/112#pullrequestreview-6579069139",
+      "profileURL": "https://x402blockchains.com/ai-agents-apps/?project=kasgate"
     },
     {
       "id": "solquant-402",
@@ -164,7 +174,8 @@
       ],
       "scope": "Basic Base/Solana merchant profile; same PR also contains Moni Watch Cloud. No security audit certification or usage verification.",
       "application": "https://github.com/X402blockchains/awesome-x402/pull/82",
-      "approval": "https://github.com/X402blockchains/awesome-x402/pull/82#pullrequestreview-6579069982"
+      "approval": "https://github.com/X402blockchains/awesome-x402/pull/82#pullrequestreview-6579069982",
+      "profileURL": "https://x402blockchains.com/ai-agents-apps/?project=solquant-402"
     },
     {
       "id": "moni-watch-cloud",
@@ -179,7 +190,20 @@
       ],
       "scope": "Separate basic Base/Solana product profile in same PR; no customer-volume/settlement verification.",
       "application": "https://github.com/X402blockchains/awesome-x402/pull/82",
-      "approval": "https://github.com/X402blockchains/awesome-x402/pull/82#pullrequestreview-6579069982"
+      "approval": "https://github.com/X402blockchains/awesome-x402/pull/82#pullrequestreview-6579069982",
+      "profileURL": "https://x402blockchains.com/ai-agents-apps/?project=moni-watch-cloud"
     }
-  ]
+  ],
+  "publishedAt": "2026-12-31T22:15:58.778Z",
+  "newListingsURL": "https://x402blockchains.com/#new-reviewed-listings",
+  "catalogURL": "https://x402blockchains.com/ai-agents-apps/reviewed-projects.json",
+  "registryMerge": "https://github.com/X402blockchains/x402-registry/pull/144",
+  "verification": {
+    "newProfiles": 12,
+    "totalProfiles": 139,
+    "existingProfilesPreserved": 127,
+    "officialLogosVerified": 12,
+    "featuredRankingScriptUnchanged": true,
+    "activityVerification": "Outside basic directory scope"
+  }
 }
