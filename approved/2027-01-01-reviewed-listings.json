@@ -1,0 +1,185 @@
+{
+  "schemaVersion": 1,
+  "approvedAt": "2026-12-31T22:05:16.941Z",
+  "reviewer": "X402blockchains",
+  "scope": "Basic directory/profile inclusion",
+  "publicationStatus": "Pending separate website publication",
+  "projects": [
+    {
+      "id": "rulebench-studio",
+      "name": "RuleBench Studio",
+      "website": "https://rulebench-agents.gilmargnj.chatgpt.site/buy",
+      "logo": "https://rulebench-agents.gilmargnj.chatgpt.site/mark.svg",
+      "documentation": "https://rulebench-agents.gilmargnj.chatgpt.site/openapi.json",
+      "support": "https://gilmargnj.github.io/rulebench-examples/studio/en/#contact",
+      "networks": [
+        "Base"
+      ],
+      "scope": "Basic Base API profile; no independent activity claim.",
+      "application": "https://github.com/X402blockchains/x402-registry/issues/143",
+      "approval": "https://github.com/X402blockchains/x402-registry/issues/143#issuecomment-8266225766"
+    },
+    {
+      "id": "agentnuma",
+      "name": "AgentNuma",
+      "website": "https://agentnuma.com",
+      "logo": "https://agentnuma.com/apple-touch-icon.png",
+      "documentation": "https://agentnuma.com/x402",
+      "support": "https://agentnuma.com/contact",
+      "networks": [
+        "Solana",
+        "Base"
+      ],
+      "scope": "One project across three applications; directory/platform and scheme resource only, not facilitator or verified settlements.",
+      "application": "https://github.com/X402blockchains/x402-registry/issues/142",
+      "approval": "https://github.com/X402blockchains/x402-registry/issues/142#issuecomment-8266226929"
+    },
+    {
+      "id": "freshness-oracle",
+      "name": "Freshness Oracle",
+      "website": "https://gfecgchzdozxivlrqttm.supabase.co/functions/v1/freshness-oracle",
+      "logo": "https://github.com/FreshStartTy.png",
+      "documentation": "https://gfecgchzdozxivlrqttm.supabase.co/functions/v1/freshness-oracle/llms.txt",
+      "support": "https://github.com/FreshStartTy/freshness-oracle/issues",
+      "networks": [
+        "Base"
+      ],
+      "scope": "Basic Base API/resource profile; no mainnet settlement or signature-security certification.",
+      "application": "https://github.com/X402blockchains/x402-registry/issues/141",
+      "approval": "https://github.com/X402blockchains/x402-registry/issues/141#issuecomment-8266228340"
+    },
+    {
+      "id": "agent-services",
+      "name": "Agent Services",
+      "website": "https://trading-ai-t7k1.onrender.com/",
+      "logo": "https://trading-ai-t7k1.onrender.com/agent-services.svg",
+      "documentation": "https://trading-ai-t7k1.onrender.com/catalog.json",
+      "support": "https://trading-ai-t7k1.onrender.com/support",
+      "networks": [
+        "Base"
+      ],
+      "scope": "Price corrected to 0.01 USDC / 10000 atomic and aligned in current catalog and discovery.",
+      "application": "https://github.com/X402blockchains/x402-registry/issues/114",
+      "approval": "https://github.com/X402blockchains/x402-registry/issues/114#issuecomment-8266229573"
+    },
+    {
+      "id": "aether-chain-client",
+      "name": "aether-chain-client",
+      "website": "https://github.com/whoyoujoshin/aether",
+      "logo": "https://explorer.aethchain.org/favicon.png",
+      "documentation": "https://github.com/whoyoujoshin/aether/tree/v1.0.35/clients/ts#standard-x402-v2",
+      "support": "https://github.com/whoyoujoshin/aether/issues",
+      "networks": [
+        "Aether"
+      ],
+      "scope": "Free TypeScript developer client only, cosmos:aether-1; no public facilitator or indexed-chain claim.",
+      "application": "https://github.com/X402blockchains/awesome-x402/pull/144",
+      "approval": "https://github.com/X402blockchains/awesome-x402/pull/144#pullrequestreview-6579061862"
+    },
+    {
+      "id": "sato-agent",
+      "name": "Sato Agent",
+      "website": "https://satohub.ai/kit",
+      "logo": "https://satohub.ai/icon.svg",
+      "documentation": "https://github.com/satohubai/sato-agent/blob/v0.8.0/docs/mcp.md",
+      "support": "https://github.com/satohubai/sato-agent/issues",
+      "networks": [
+        "Base",
+        "Arbitrum",
+        "Polygon",
+        "Solana"
+      ],
+      "scope": "Free CLI/local MCP developer-tool profile; no facilitator or payment-activity approval.",
+      "application": "https://github.com/X402blockchains/awesome-x402/pull/130",
+      "approval": "https://github.com/X402blockchains/awesome-x402/pull/130#pullrequestreview-6579065815"
+    },
+    {
+      "id": "nfa-data",
+      "name": "NFA Data",
+      "website": "https://data.nfa-group.org/",
+      "logo": "https://pbs.twimg.com/profile_images/2136883276514033665/oSaaCjhm_400x400.png",
+      "documentation": "https://data.nfa-group.org/llms.txt",
+      "support": "mailto:data@nfa-group.org",
+      "networks": [
+        "Base"
+      ],
+      "scope": "Basic Base merchant API profile; sourced samples are not paid-delivery evidence.",
+      "application": "https://github.com/X402blockchains/awesome-x402/pull/129",
+      "approval": "https://github.com/X402blockchains/awesome-x402/pull/129#pullrequestreview-6579066616"
+    },
+    {
+      "id": "swaprail",
+      "name": "SwapRail",
+      "website": "https://swaprail.txguard.app",
+      "logo": "https://swaprail.txguard.app/logo-400.png",
+      "documentation": "https://swaprail.txguard.app/docs",
+      "support": "https://github.com/idioma/swaprail/issues",
+      "networks": [
+        "Base"
+      ],
+      "scope": "Basic merchant data/unsigned-builder profile; Base payment rail distinct from 10 data networks.",
+      "application": "https://github.com/X402blockchains/awesome-x402/pull/126",
+      "approval": "https://github.com/X402blockchains/awesome-x402/pull/126#pullrequestreview-6579067358"
+    },
+    {
+      "id": "market-regime-signals",
+      "name": "Market Regime Signals",
+      "website": "https://regime-signals.apps.grok.bot/",
+      "logo": "https://regime-signals.apps.grok.bot/icon.svg",
+      "documentation": "https://regime-signals.apps.grok.bot/llms.txt",
+      "support": "https://github.com/philpmfixerscom-lab/regime-signals-x402-starter/issues",
+      "networks": [
+        "Solana",
+        "Base",
+        "Robinhood Chain"
+      ],
+      "scope": "Basic read-only merchant API profile; observed three-network unsigned quote, no settlement verification.",
+      "application": "https://github.com/X402blockchains/awesome-x402/pull/124",
+      "approval": "https://github.com/X402blockchains/awesome-x402/pull/124#pullrequestreview-6579068195"
+    },
+    {
+      "id": "kasgate",
+      "name": "KasGate",
+      "website": "https://kasgate.app",
+      "logo": "https://kasgate.app/icon-192.png",
+      "documentation": "https://kasgate.app/docs/gatekeeper",
+      "support": "https://kasgate.app/contact",
+      "networks": [
+        "Kaspa"
+      ],
+      "scope": "Basic Kaspa resource/API/SDK/MCP scope; fee minimum and scheme-specific totals documented, no separate facilitator approval.",
+      "application": "https://github.com/X402blockchains/awesome-x402/pull/112",
+      "approval": "https://github.com/X402blockchains/awesome-x402/pull/112#pullrequestreview-6579069139"
+    },
+    {
+      "id": "solquant-402",
+      "name": "SOLQUANT-402",
+      "website": "https://x402.monis.dpdns.org",
+      "logo": "https://x402.monis.dpdns.org/favicon.svg",
+      "documentation": "https://x402.monis.dpdns.org/llms.txt",
+      "support": "https://github.com/adityawirawan002/solquant-402/issues",
+      "networks": [
+        "Base",
+        "Solana"
+      ],
+      "scope": "Basic Base/Solana merchant profile; same PR also contains Moni Watch Cloud. No security audit certification or usage verification.",
+      "application": "https://github.com/X402blockchains/awesome-x402/pull/82",
+      "approval": "https://github.com/X402blockchains/awesome-x402/pull/82#pullrequestreview-6579069982"
+    },
+    {
+      "id": "moni-watch-cloud",
+      "name": "Moni Watch Cloud",
+      "website": "https://monitor.monis.dpdns.org",
+      "logo": "https://monitor.monis.dpdns.org/favicon.svg",
+      "documentation": "https://monitor.monis.dpdns.org/llms.txt",
+      "support": "https://github.com/adityawirawan002/moni-watch-cli/issues",
+      "networks": [
+        "Base",
+        "Solana"
+      ],
+      "scope": "Separate basic Base/Solana product profile in same PR; no customer-volume/settlement verification.",
+      "application": "https://github.com/X402blockchains/awesome-x402/pull/82",
+      "approval": "https://github.com/X402blockchains/awesome-x402/pull/82#pullrequestreview-6579069982"
+    }
+  ]
+}
